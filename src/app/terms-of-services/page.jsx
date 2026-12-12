@@ -123,7 +123,7 @@ const termsSections = [
 
   {
     title: "Section 20 – Contact Information",
-    content: [`Questions about the Terms of Service should be sent to us at <a href="mailto:hello@cmykprint.shop" class="hover:text-[#f12f88]">hello@cmykprint.shop</a>`],
+    content: [`Questions about the Terms of Service should be sent to us at <a href="mailto:info@cmykprint.shop" class="hover:text-[#f12f88]">info@cmykprint.shop</a>`],
   },
 ];
 

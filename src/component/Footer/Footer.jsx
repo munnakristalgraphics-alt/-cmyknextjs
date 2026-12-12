@@ -49,13 +49,6 @@ export default function Footer() {
               alt="Union Bug"
               className="object-contain"
             />
-            <Image
-              src="https://wp.cmykprint.shop/wp-content/uploads/2023/11/Distributor_Member_Grayscale-white.png.webp"
-              alt="Sage Member"
-              width={154}
-              height={77}
-              className="object-contain"
-            />
           </div>
         </div>
 
@@ -79,9 +72,9 @@ export default function Footer() {
             Say Hello
           </h3>
           <p className="text-lg">
-            <Link className="text-white hover:text-[#f12f88]" href="mailto:hello@cmykprint.shop">hello@cmykprint.shop</Link>{" "}
+            <Link className="text-white hover:text-[#f12f88]" href="mailto:info@cmykprint.shop">info@cmykprint.shop</Link>{" "}
             <br />
-            <Link className="text-white hover:text-[#f12f88]" href="tel:+18183427822">+1 (818) 342-7822</Link>
+            <Link className="text-white hover:text-[#f12f88]" href="tel:+18188847046">+1(818) 884-7046</Link>
           </p>
         </div>
       </div>

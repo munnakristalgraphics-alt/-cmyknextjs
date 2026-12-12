@@ -516,10 +516,10 @@ export default function ProductPurchasePanel({
             <div>
               Need Help? Call Us{" "}
               <Link
-                href="tel:+18183427822"
+                href="tel:+18188847046"
                 className="transition-colors hover:text-pink-500"
               >
-                +1 (818) 342-7822
+                +1(818) 884-7046
               </Link>{" "}
               <br />
               Monday - Friday 9:00 AM - 5:00 PM

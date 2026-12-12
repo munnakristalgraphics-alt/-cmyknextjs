@@ -77,7 +77,7 @@ export async function POST(request) {
 
 	try {
 		const transporter = getTransporter()
-		const to = process.env.CONTACT_TO_EMAIL || "hello@cmykprint.shop"
+		const to = process.env.CONTACT_TO_EMAIL || "info@cmykprint.shop"
 		const from = process.env.CONTACT_FROM_EMAIL || process.env.SMTP_USER
 		const safeContact = Object.fromEntries(
 			Object.entries(contact).map(([key, value]) => [key, typeof value === "string" ? escapeHtml(value) : value])

@@ -16,13 +16,13 @@ const contactItems = [
   },
   {
     icon: Smartphone,
-    text: "+1 (818) 342-7822",
-    href: "tel:+18183427822",
+    text: "+1(818) 884-7046",
+    href: "tel:+18188847046",
   },
   {
     icon: Mail,
-    text: "hello@cmykprint.shop",
-    href: "mailto:hello@cmykprint.shop",
+    text: "info@cmykprint.shop",
+    href: "mailto:info@cmykprint.shop",
   },
 ];
 
